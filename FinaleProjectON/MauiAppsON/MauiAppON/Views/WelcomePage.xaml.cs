@@ -1,4 +1,4 @@
-namespace MauiAppON.Views;
+namespace Views;
 
 public partial class WelcomePage : ContentPage
 {
